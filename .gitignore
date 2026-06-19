@@ -1,0 +1,4 @@
+# NEVER commit real configs with keys
+*.local.json
+.env
+.env.local
